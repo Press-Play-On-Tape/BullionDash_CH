@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 3,
+  "binaries": [
+    {
+      "title": "Lode Runner",
+      "filename": "Loderunner.hex",
+      "flashdata": "fxdata.bin",
+      "device": "ArduboyFX"
+    }
+  ]
+}

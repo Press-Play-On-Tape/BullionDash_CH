@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "title": "Lode Runner",
+  "description": "A version of the classic 'Lode Runner' for the Arduboy.",
+  "author": "Press Play On Tape",
+  "version": "1.1.1",
+  "date": "2018-02-15",
+  "genre": "Action",
+  "publisher": "Press Play On Tape",
+  "code": "Press Play On Tape",
+  "art": "Press Play On Tape",
+  "sound": "Press Play On Tape",
+  "url": "https://github.com/Press-Play-On-Tape/LodeRunner_FX",
+  "sourceUrl": "https://github.com/Press-Play-On-Tape/LodeRunner_FX",
+  "email": "simon@bloggingadeadhorse.com",
+  "companion": "",
+  "banner": "banner.png",
+  "binaries": [
+    {
+      "title": "The Game",
+      "filename": "Loderunner.hex",
+      "device": "Arduboy"
+    }
+  ]
+}

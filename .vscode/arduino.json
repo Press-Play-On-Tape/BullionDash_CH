@@ -1,0 +1,6 @@
+{
+    "configuration": "opt=oslto",
+    "output": "../build-chgame-bulliondash",
+    "board": "CHGame:ch32v:rev0",
+    "sketch": "BullionDash_CH.ino"
+}

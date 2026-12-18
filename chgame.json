@@ -1,0 +1,18 @@
+{
+  "id": "bulliondash",
+  "title": "BULLION DASH",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "Dig, climb and dash for the gold across 155 levels while the guards close in. Converted from the Arduboy FX to CHGame, in 16 colours.",
+  "genre": "Action",
+  "license": "BSD-3-Clause",
+  "url": "https://github.com/Press-Play-On-Tape/LodeRunner_FX",
+  "sourceUrl": "https://github.com/Press-Play-On-Tape/LodeRunner_FX",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "D-pad", "action": "Run, climb and drop"},
+    {"control": "A", "action": "Dig left / start"},
+    {"control": "B", "action": "Dig right"},
+    {"control": "A + B", "action": "Hold to give up the level"}
+  ]
+}

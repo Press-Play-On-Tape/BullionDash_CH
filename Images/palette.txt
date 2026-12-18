@@ -1,0 +1,28 @@
+# Lode Runner's 16 colours on CHGame, for scripts/make_colour_art.py.
+#
+# index  red green blue  name (each 0-255)
+# Colours 0 and 1 are also what the one-bit (unedited) images draw in.
+# Colour 15 is "clear": never drawn. Its colour is what to paint in a PNG for
+# pixels to leave alone (transparency works too).
+
+0     0   0   0  black
+1   255 255 255  white
+2     0   0 255  blue (Images/ bricks, banner)
+3   126  37  83  purple
+4     0 135  81  dark green
+5   128  64   3  brown (banner)
+6    95  87  79  dark grey
+7   194 195 199  light grey
+8   255   0  77  red
+9   255 163   0  orange
+10  255 236  39  yellow
+11    0 228  54  green
+12   41 173 255  blue
+13  204 102 255  lilac (banner)
+14  253 128   8  dark orange (Images/ numbers)
+15  255   0 255  clear
+
+# When an enemy is reborn it borrows the player's rebirth frames, drawn
+# through this remap:
+# "from=to" palette indices, for example "enemy: 1=8" draws white as red.
+enemy:
